@@ -1,0 +1,12 @@
+
+{% block content %}
+    
+
+<form method="post">
+    {% csrf_token %}
+
+    {{form.as_p}}
+
+    <button class="btn btn-primary">Rigstration</button>
+</form>
+{% endblock content %}
